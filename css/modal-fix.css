@@ -1,0 +1,28 @@
+/* Keeps the browser's hidden state from being overridden by .modal { display: grid }. */
+.modal[hidden] {
+  display: none;
+}
+
+/* Dedicated popup controls; the primary action is no longer styled as the close icon. */
+.modal-dismiss {
+  position: absolute;
+  top: 11px;
+  right: 15px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 26px;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.modal-actions .button {
+  margin: 0;
+}
